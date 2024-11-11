@@ -35,4 +35,4 @@ Admin --> (Модерировать комментарии)
 ```
 </details>
 
-![替代文本](./out/lab3/project14-1965823945.wiki/puml/task03/1/1.png)
+![替代文本](./out/lab3/project14-1965823945.wiki/puml/lab3/task03/1/1.png)

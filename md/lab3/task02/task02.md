@@ -25,7 +25,7 @@ package "Большое исследование" {
 ```
 </details>
 
-![替代文本](./out/lab3/project14-1965823945.wiki/puml/task02/Big%20Picture/Big%20Picture.png)
+![替代文本](./out/lab3/project14-1965823945.wiki/puml/lab3/task02/Big%20Picture/Big%20Picture.png)
 
 ## 2. Моделирование процессов
 
@@ -50,7 +50,7 @@ package "Моделирование процесса" {
 ```
 </details>
 
-![替代文本](./out/lab3/project14-1965823945.wiki/puml/task02/Process%20Modeling/Process%20Modeling.png)
+![替代文本](./out/lab3/project14-1965823945.wiki/puml/lab3/task02/Process%20Modeling/Process%20Modeling.png)
 
 ## 3. Разработка программного обеспечения
 
@@ -73,5 +73,5 @@ package "Проектирование" {
 ```
 </details>
 
-![替代文本](./out/lab3/project14-1965823945.wiki/puml/task02/Software%20Design/Software%20Design.png)
+![替代文本](./out/lab3/project14-1965823945.wiki/puml/lab3/task02/Software%20Design/Software%20Design.png)
 

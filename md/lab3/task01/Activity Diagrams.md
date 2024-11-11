@@ -19,7 +19,7 @@ stop
 ```
 </details>
 
-![替代文本](./out/lab3/project14-1965823945.wiki/puml/task01/Activity%20Diagram/Activity%20Diagram.png)
+![替代文本](./out/lab3/project14-1965823945.wiki/puml/lab3/task01/Activity%20Diagram/Activity%20Diagram.png)
 <details>
 <summary>код puml</summary>
 
@@ -35,4 +35,4 @@ stop
 ```
 </details>
 
-![替代文本](./out/lab3/project14-1965823945.wiki/puml/task01/Activity%20Diagram/Activity%20Diagram-1.png)
+![替代文本](./out/lab3/project14-1965823945.wiki/puml/lab3/task01/Activity%20Diagram/Activity%20Diagram-1.png)

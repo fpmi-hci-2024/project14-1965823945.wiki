@@ -40,7 +40,7 @@ app_server --> external_api : "Поделиться статьей"
 ```
 </details>
 
-![替代文本](./out/lab3/project14-1965823945.wiki/puml/task04/Container%20diagram/Container%20diagram.png)
+![替代文本](./out/lab3/project14-1965823945.wiki/puml/lab3/task04/Container%20diagram/Container%20diagram.png)
 
 ## Контейнерная диаграмма
 Контейнерная диаграмма показывает, как различные контейнеры системы взаимодействуют друг с другом.
@@ -67,4 +67,4 @@ social_sharing --> article_management : "Делится"
 ```
 </details>
 
-![替代文本](./out/lab3/project14-1965823945.wiki/puml/task04/Component%20diagram/Component%20diagram.png)
+![替代文本](./out/lab3/project14-1965823945.wiki/puml/lab3/task04/Component%20diagram/Component%20diagram.png)

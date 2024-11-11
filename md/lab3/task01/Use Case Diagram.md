@@ -26,4 +26,4 @@ actor Администратор
 ```
 </details>
 
-![替代文本](./out/lab3/project14-1965823945.wiki/puml/task01/Use%20Case%20Diagram/Use%20Case%20Diagram.png)
+![替代文本](./out/lab3/project14-1965823945.wiki/puml/lab3/task01/Use%20Case%20Diagram/Use%20Case%20Diagram.png)

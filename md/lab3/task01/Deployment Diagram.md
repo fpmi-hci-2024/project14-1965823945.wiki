@@ -24,4 +24,4 @@ app --> db : подключается к
 ```
 </details>
 
-![替代文本](./out/lab3/project14-1965823945.wiki/puml/task01/Deployment%20Diagram/Deployment%20Diagram.png)
+![替代文本](./out/lab3/project14-1965823945.wiki/puml/lab3/task01/Deployment%20Diagram/Deployment%20Diagram.png)
