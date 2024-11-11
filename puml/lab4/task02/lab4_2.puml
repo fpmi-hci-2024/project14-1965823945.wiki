@@ -1,0 +1,46 @@
+@startuml
+entity "Статья" as articles {
+    + id : INTEGER
+    + title : VARCHAR(255)
+    + content : TEXT
+    + author_id : INTEGER
+    + category_id : INTEGER
+    + created_at : TIMESTAMP
+    + updated_at : TIMESTAMP
+}
+
+entity "Автор" as authors {
+    + id : INTEGER
+    + name : VARCHAR(255)
+    + email : VARCHAR(255)
+    + bio : TEXT
+}
+
+entity "Категория" as categories {
+    + id : INTEGER
+    + name : VARCHAR(255)
+}
+
+entity "Тег" as tags {
+    + id : INTEGER
+    + name : VARCHAR(255)
+}
+
+entity "Статья_Тег" as article_tags {
+    + article_id : INTEGER
+    + tag_id : INTEGER
+}
+
+entity "Пользователь" as users {
+    + id : INTEGER
+    + username : VARCHAR(255)
+    + password : VARCHAR(255)
+    + role : VARCHAR(255)
+}
+
+articles --|> authors : "author_id"
+articles --|> categories : "category_id"
+articles --o article_tags : "article_id"
+tags --o article_tags : "tag_id"
+
+@enduml
