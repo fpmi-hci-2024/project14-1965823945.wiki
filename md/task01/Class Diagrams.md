@@ -37,7 +37,7 @@ class Комментарий {
 ```
 </details>
 
-![替代文本](../../out/lab3/project14-1965823945.wiki/puml/task01/Class%20Diagram/Class%20Diagram.png)
+![替代文本](./out/lab3/project14-1965823945.wiki/puml/task01/Class%20Diagram/Class%20Diagram.png)
 <details>
 <summary>код puml</summary>
 
@@ -63,7 +63,7 @@ class Река {
 ```
 </details>
 
-![替代文本](../../out/lab3/project14-1965823945.wiki/puml/task01/Class%20Diagram/Class%20Diagram-1.png)
+![替代文本](./out/lab3/project14-1965823945.wiki/puml/task01/Class%20Diagram/Class%20Diagram-1.png)
 <details>
 <summary>код puml</summary>
 
@@ -87,7 +87,7 @@ class ПрофильАдминистратора {
 ```
 </details>
 
-![替代文本](../../out/lab3/project14-1965823945.wiki/puml/task01/Class%20Diagram/Class%20Diagram-2.png)
+![替代文本](./out/lab3/project14-1965823945.wiki/puml/task01/Class%20Diagram/Class%20Diagram-2.png)
 <details>
 <summary>код puml</summary>
 
@@ -109,7 +109,7 @@ class Пост {
 ```
 </details>
 
-![替代文本](../../out/lab3/project14-1965823945.wiki/puml/task01/Class%20Diagram/Class%20Diagram-3.png)
+![替代文本](./out/lab3/project14-1965823945.wiki/puml/task01/Class%20Diagram/Class%20Diagram-3.png)
 <details>
 <summary>код puml</summary>
 
@@ -132,4 +132,4 @@ class Пользователь {
 ```
 </details>
 
-![替代文本](../../out/lab3/project14-1965823945.wiki/puml/task01/Class%20Diagram/Class%20Diagram-4.png)
+![替代文本](./out/lab3/project14-1965823945.wiki/puml/task01/Class%20Diagram/Class%20Diagram-4.png)

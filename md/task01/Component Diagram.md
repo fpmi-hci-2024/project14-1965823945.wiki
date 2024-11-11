@@ -20,5 +20,5 @@ package "Система блога" {
 ```
 </details>
 
-![替代文本](../../out/lab3/project14-1965823945.wiki/puml/task01/Component%20Diagrams/Component%20Diagrams.png)
+![替代文本](./out/lab3/project14-1965823945.wiki/puml/task01/Component%20Diagrams/Component%20Diagrams.png)
 

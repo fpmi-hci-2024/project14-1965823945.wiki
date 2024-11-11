@@ -37,4 +37,4 @@ entity "Комментарий" {
 ```
 </details>
 
-![替代文本](../../out/lab3/project14-1965823945.wiki/puml/task01/ERD/ERD.png)
+![替代文本](./out/lab3/project14-1965823945.wiki/puml/task01/ERD/ERD.png)

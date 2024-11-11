@@ -24,4 +24,4 @@ package "Управление контентом" {
 ```
 </details>
 
-![替代文本](../../out/lab3/project14-1965823945.wiki/puml/task01/Package%20Diagram/Package%20Diagram.png)
+![替代文本](./out/lab3/project14-1965823945.wiki/puml/task01/Package%20Diagram/Package%20Diagram.png)
