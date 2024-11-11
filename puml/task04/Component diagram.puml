@@ -1,0 +1,14 @@
+@startuml
+rectangle "Система блога" {
+    rectangle user_management as "Компонент управления пользователями"
+    rectangle article_management as "Компонент управления статьями"
+    rectangle tag_category_management as "Компонент управления тегами и категориями"
+    rectangle search_filter as "Компонент поиска и фильтрации"
+    rectangle social_sharing as "Компонент социального обмена"
+}
+
+user_management --> article_management : "Управляет"
+article_management --> tag_category_management : "Использует"
+search_filter --> article_management : "Фильтрует"
+social_sharing --> article_management : "Делится"
+@enduml
